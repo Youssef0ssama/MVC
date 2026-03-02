@@ -1,0 +1,60 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bin/
+obj/
+
+# Auto-generated files
+Generated\ Files/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+
+# Entity Framework
+**/migrations/
+
+# Rider
+.idea/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userprefs
+
+# Backup & report files
+*.log
+*.tbd
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# StyleCop
+StyleCopReport.xml
+
+# IIS Express
+/.vs
+
+# Node.js
+node_modules/
+
+# Misc
+*.dbmdl
+*.cache
+.htpasswd
+
+# OS generated
+Thumbs.db
+Desktop.ini
